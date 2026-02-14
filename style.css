@@ -66,6 +66,14 @@ button {
   font-weight: bold;
 }
 
+.heart-rain span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 22px;
+  animation: heartFloat 5s linear infinite;
+  opacity: 0.9;
+}
+
 @keyframes float {
   from { transform: translate(-50%, 0); }
   to   { transform: translate(-50%, -10px); }
